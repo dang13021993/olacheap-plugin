@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:apps="http://schemas.google.com/apps/2006">
+<title>OlaMail booking labels</title>
+<entry><category term="filter"></category><title>OlaMail URGENT</title><content></content>
+<apps:property name="hasTheWord" value="subject:(&quot;urgent&quot; OR &quot;至急&quot; OR &quot;緊急&quot; OR &quot;khẩn cấp&quot; OR &quot;긴급&quot; OR &quot;REFUND FAILED&quot; OR &quot;Delivery Status Notification (Failure)&quot;)"/>
+<apps:property name="label" value="OlaMail/URGENT"/>
+<apps:property name="sizeOperator" value="s_sl"/><apps:property name="sizeUnit" value="s_smb"/></entry>
+<entry><category term="filter"></category><title>OlaMail BUS</title><content></content>
+<apps:property name="hasTheWord" value="subject:(&quot;charter bus&quot; OR &quot;coach rental&quot; OR &quot;bus quote&quot; OR &quot;貸切バス&quot; OR &quot;観光バス&quot; OR &quot;전세버스&quot; OR &quot;버스 대절&quot; OR &quot;thuê bus&quot; OR &quot;thuê xe bus&quot;)"/>
+<apps:property name="label" value="OlaMail/BUS"/>
+<apps:property name="sizeOperator" value="s_sl"/><apps:property name="sizeUnit" value="s_smb"/></entry>
+<entry><category term="filter"></category><title>OlaMail PRIVATE CAR</title><content></content>
+<apps:property name="hasTheWord" value="subject:(&quot;private car&quot; OR &quot;private transfer&quot; OR &quot;private vehicle&quot; OR &quot;car rental&quot; OR &quot;NIPPON&quot; OR &quot;ハイヤー&quot; OR &quot;レンタカー&quot; OR &quot;thuê xe riêng&quot; OR &quot;専用車&quot; OR &quot;Alphard&quot; OR &quot;HiAce&quot;)"/>
+<apps:property name="label" value="OlaMail/PRIVATE CAR"/>
+<apps:property name="sizeOperator" value="s_sl"/><apps:property name="sizeUnit" value="s_smb"/></entry>
+<entry><category term="filter"></category><title>OlaMail AIRPORT</title><content></content>
+<apps:property name="hasTheWord" value="subject:(&quot;airport transfer&quot; OR &quot;airport pickup&quot; OR &quot;airport pick-up&quot; OR &quot;airport drop-off&quot; OR &quot;narita airport&quot; OR &quot;haneda airport&quot; OR &quot;kansai airport&quot; OR &quot;airport shuttle&quot; OR &quot;itami airport&quot; OR &quot;空港送迎&quot; OR &quot;成田接機&quot; OR &quot;機場接送&quot; OR &quot;공항 이동&quot; OR &quot;공항 픽업&quot; OR &quot;đưa đón sân bay&quot;)"/>
+<apps:property name="label" value="OlaMail/AIRPORT"/>
+<apps:property name="sizeOperator" value="s_sl"/><apps:property name="sizeUnit" value="s_smb"/></entry>
+<entry><category term="filter"></category><title>OlaMail TICKETS</title><content></content>
+<apps:property name="hasTheWord" value="subject:(&quot;VOUCHER&quot; OR &quot;your ticket is ready&quot; OR &quot;Shinkansen&quot; OR &quot;Highway Bus&quot; OR &quot;PAID BUT NO TICKET&quot; OR &quot;ticket booking&quot;)"/>
+<apps:property name="label" value="OlaMail/TICKETS"/>
+<apps:property name="sizeOperator" value="s_sl"/><apps:property name="sizeUnit" value="s_smb"/></entry>
+<entry><category term="filter"></category><title>OlaMail TOUR</title><content></content>
+<apps:property name="hasTheWord" value="subject:(&quot;day tour&quot; OR &quot;private tour&quot; OR &quot;local tour&quot; OR &quot;tour booking&quot; OR &quot;land + see tours&quot; OR &quot;private day tour&quot; OR &quot;tour quotation&quot; OR &quot;tour itinerary&quot; OR &quot;sightseeing tour&quot; OR &quot;観光ガイド&quot; OR &quot;金継ぎ体験&quot; OR &quot;workshop&quot;)"/>
+<apps:property name="label" value="OlaMail/TOUR"/>
+<apps:property name="sizeOperator" value="s_sl"/><apps:property name="sizeUnit" value="s_smb"/></entry>
+<entry><category term="filter"></category><title>OlaMail HOTEL - RYOKAN</title><content></content>
+<apps:property name="hasTheWord" value="subject:(&quot;ryokan&quot; OR &quot;ryokan+car&quot; OR &quot;ryokan request&quot; OR &quot;団体宿泊&quot; OR &quot;hotel reservation&quot; OR &quot;hotel booking&quot; OR &quot;宿泊予約&quot;)"/>
+<apps:property name="label" value="OlaMail/HOTEL - RYOKAN"/>
+<apps:property name="sizeOperator" value="s_sl"/><apps:property name="sizeUnit" value="s_smb"/></entry>
+<entry><category term="filter"></category><title>OlaMail PAYMENT</title><content></content>
+<apps:property name="hasTheWord" value="subject:(&quot;Payment received&quot; OR &quot;payment failed&quot; OR &quot;payment reminder&quot; OR &quot;deposit&quot; OR &quot;PAID BUT NO TICKET&quot; OR &quot;NOT PAID&quot; OR &quot;refund&quot; OR &quot;刷退&quot; OR &quot;返金&quot; OR &quot;thanh toán&quot; OR &quot;invoice&quot;)"/>
+<apps:property name="label" value="OlaMail/PAYMENT"/>
+<apps:property name="sizeOperator" value="s_sl"/><apps:property name="sizeUnit" value="s_smb"/></entry>
+</feed>
