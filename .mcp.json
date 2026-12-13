@@ -2,7 +2,7 @@
   "mcpServers": {
     "olacheap": {
       "type": "http",
-      "url": "https://olacheap.com/api/mcp"
+      "url": "https://olacheap.com/api/mcp/claude"
     }
   }
 }
