@@ -22,7 +22,7 @@ Status words: DONE (tested for real), IN PROGRESS, NEED APPROVAL, BLOCKED.
 
 ## P0-2 duplicate OlaChill notices at booking@
 
-- **IN PROGRESS: olachill-monorepo PR #3051** (draft), branch `claude/desk-drop-partners-copy`.
+- **IN PROGRESS: olachill-monorepo PR #3051 — merged 2026-12-16 15:42 UTC as 21abbd10; CI fully green.** Goes live with the batched VPS deploy at 03:00 UTC on 2026-12-17 (owner rule: deploys are batched, no dispatch per PR). Check booking@ after that.
   - Notices to booking@ now go out once, From no-reply@.
   - The OlaMail copy From partners@ is removed.
   - Customer mail, the backup inbox and mail to partners@ are unchanged.
