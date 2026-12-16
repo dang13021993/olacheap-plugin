@@ -46,10 +46,10 @@ Status words: DONE (tested for real), IN PROGRESS, NEED APPROVAL, BLOCKED.
 
 ## P1
 
-- **olacheap.com PR #866** (staff step-up defaults to live in production).
-  - Reviewed. Production already sets `STAFF_STEPUP_MODE: "live"`, so this only hardens the case where the setting is missing.
-  - CI is green and the merge is clean.
-  - **NEED APPROVAL:** the merge was blocked by the session's permission guard.
+- **olacheap.com PR #866 — DONE.** Merged 2026-12-16 as 523a6f4e (owner approved).
+  - Deploy to production succeeded, including the site crawl. CI is green.
+  - OlaMail staging: one Roundcube UI test (desktop Back, PHP 1.6.20) failed once and passed on the single allowed re-run.
+  - The "Activate encrypted Web Push" job still fails on the known composer audit. It rolls back safely; Codex #860/#881 cover it.
 - **Web Push:** handled by Codex PR #860 and #881 (jwt-library upgrade). Not duplicated here.
 - **OlaMail C2–C4:** not started (branch `claude/olamail-manage-c` has C1 only).
 
