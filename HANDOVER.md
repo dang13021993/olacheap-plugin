@@ -83,3 +83,16 @@ Status words: DONE (tested for real), IN PROGRESS, NEED APPROVAL, BLOCKED.
   - S3150 DNS / Resend.
   - Safe TEST-order mechanism for the 4 sites.
   - C3/C4.
+
+## Update 2026-12-16 18:15 UTC
+
+- **Osaka:** #97 is live (Pages production on a38b3dc5; `/healthz` returns 200). #81 is closed with a comment. DONE.
+- **staging.olacheap.com:**
+  - The first staging deploy failed its quality gate: my noindex header broke `tests/retired-pages.test.ts`.
+  - Fixed: the header now applies only when `NEXT_PUBLIC_APP_ENV=staging`, through a constant outside `headers()`. The test passes in both default and staging env.
+  - The staging deploy was re-dispatched from `claude/olacheap-staging-domain`. TODO: read the result of the "Attach custom domain (staging)" step, then open a PR.
+- **Possible overlap to check (next session):**
+  - olachill-monorepo #3054 (other Claude session) adds a booking@ copy for `/api/bus-request`.
+  - olachillbus repo #61 (live since 12-07) already sends a booking@ copy from olachillbus.com's own `/api/quote`.
+  - If any olachillbus.com form posts to BOTH paths, booking@ would get two copies. Check which endpoint olachillbus.com forms call before merging #3054.
+- **Codex today:** #876, #881 (Web Push library and duplicate-purchase guard) and #883/#884 are merged; #885/#886 are open. None overlap with my items.
