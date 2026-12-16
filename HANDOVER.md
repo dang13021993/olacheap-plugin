@@ -42,7 +42,7 @@ Status words: DONE (tested for real), IN PROGRESS, NEED APPROVAL, BLOCKED.
 
 ## P0-4 TEST orders on 4 sites
 
-- Not started in this session. The owner must confirm that TEST orders do not reach real suppliers or operators.
+- **CANCELLED by owner 2026-12-16 ("k cần").** Do not create TEST orders on the 4 sites.
 
 ## P1
 
