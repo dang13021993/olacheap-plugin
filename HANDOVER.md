@@ -59,3 +59,27 @@ Status words: DONE (tested for real), IN PROGRESS, NEED APPROVAL, BLOCKED.
 - **Osaka PR #81: kept open.** Its drain-lock fix was not on `main`. It is carried in **Osaka PR #97** (draft, 20/20 tests pass, not deployed). Close #81 after #97 merges.
 - **staging.olacheap.com:** not started.
 - Production left untouched: Osaka #96, Tokyo #89, SimVoro v0.1.48, olachillbus #61.
+
+## Update 2026-12-16 ~17:00 UTC (Claude session out of credit — continue from here)
+
+- **Osaka PR #97 MERGED** (a38b3dc5) after one allowed re-run of a flaky browser test.
+  - TODO: confirm the Pages production deploy of a38b3dc5 succeeded and `/healthz` returns 200.
+  - Then close #81 with a comment saying its drain-lock fix landed in #97, and that its MCP status tool was intentionally replaced on main by #96.
+- **staging.olacheap.com:** olacheap.com branch `claude/olacheap-staging-domain` (deploy.yml step "Attach custom domain (staging)" + noindex header for non-production builds).
+  - A staging deploy was dispatched from that branch.
+  - TODO: read the step result. If it attached, check that https://staging.olacheap.com answers and sends `X-Robots-Tag: noindex`. Then open a PR to main.
+  - If the step says "not the pinned account" or "no DNS read permission": owner action in Cloudflare → Workers & Pages → olacheap-staging → Domains & Routes → Add Custom Domain `staging.olacheap.com`.
+- **OlaMail C2** (design decided, no code yet):
+  - "Remove mailbox" = `v-suspend-mail-account` on the node. Data is kept and restorable with `v-unsuspend-mail-account`.
+  - Never `v-delete-mail-account` from code.
+  - Customer services only, never a company mail-only zone; at least 1 mailbox stays.
+  - Gates: confirm by typing the full address, step-up, rate limit, audit (domain only).
+  - Files: `ops/olacheap-node/agent/lib/allowlist.mjs` (add both commands plus the helper ownership check, like MAIL_FORWARD_COMMANDS), `hestia.mjs`, `core.mjs` (removeMailbox/restoreMailbox under perRef lock), `server.mjs` routes `/mailboxes/{name}/remove|restore`, `src/lib/self-hosted/provisioner.ts`, `src/app/(app)/dashboard/email/owned-actions.ts`, `_ui/MailboxForms.tsx`.
+  - Tests: extend `tests/helpers/olacheap-node.ts` fakeHestia with the suspend/unsuspend commands.
+  - C1 (7a7e8f57 on `claude/olamail-manage-c`) still needs a rebase onto main and a PR.
+- **Still pending:**
+  - booking@ one-notice check after 03:00 UTC 17/12 (#3051).
+  - partners@ Google Admin check.
+  - S3150 DNS / Resend.
+  - Safe TEST-order mechanism for the 4 sites.
+  - C3/C4.
